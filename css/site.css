@@ -371,3 +371,6 @@ iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,.goog-tooltip,.goog-te-ba
 .legal li{margin-top:6px}.legal li b,.legal p b{color:var(--ink)}
 .legal a{color:var(--green);font-weight:600}
 .legal-updated{font-size:13px;font-weight:600;color:var(--muted);margin-top:0 !important}
+
+/* Streatos Quick app icon ("sq" logo) above the page title */
+.app-icon{display:block;width:72px;height:72px;border-radius:18px;margin-bottom:16px;box-shadow:0 6px 18px rgba(20,83,45,.18)}
