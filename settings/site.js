@@ -29,6 +29,11 @@ export const SITE_SETTINGS = {
     shop: '',
     restaurants: '',
     mart: '',
+    // Streatos Quick apps: paste each Play Store address once the app is live,
+    // e.g. 'https://play.google.com/store/apps/details?id=in.streatos.quick.streatos_customer'
+    quickApp: '',
+    sellerApp: '',
+    riderApp: '',
     trackOrder: '',
     vendorLogin: '',
     // legal pages (footer)
