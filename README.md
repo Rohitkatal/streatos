@@ -8,7 +8,7 @@ Plain HTML + CSS + a little JavaScript. No frameworks, no build step.
 |------------------------------------------------|-----------------------------|
 | Set where the forms are sent                   | `settings/site.js`  (formEndpoint) |
 | Add phone numbers / emails / support hours     | `settings/site.js`  (contact) |
-| Point Shop, Restaurants, Mart, Track Order, Vendor Login, Privacy, Terms, Refund, Shipping to real pages | `settings/site.js`  (links) |
+| Point the Streatos Quick app buttons (quickApp, sellerApp, riderApp) at the Play Store, or Shop, Restaurants, Mart, Track Order, Vendor Login, Privacy, Terms, Refund, Shipping to real pages | `settings/site.js`  (links) |
 | Add / remove team members, add designations, photos, LinkedIn, hide phone or email | `settings/team.js` (photos go in `images/team/`) |
 | Add Streatos branches for "Find a Branch"      | `settings/branches.js` |
 | Change how mobile / PIN / GST / FSSAI / email are checked, their messages, or photo upload limits | `settings/validation.js` |
